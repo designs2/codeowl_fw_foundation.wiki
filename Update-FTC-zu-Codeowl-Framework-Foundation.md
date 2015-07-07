@@ -10,7 +10,7 @@ Danach:
 Aktualisiere die Datenbank über das Contao Backend.
 
 ### 2. bei einem Update
-
+Lösche den Ordner "foundation" in "files/themes", damit die SCSS-Dateien auf die Version 5.2.2 upgedated werden.
 Es haben sich einige Tabellen-Namen in der MySQL-Datenbank geändert
 Benne diese Tabellen um:
 
