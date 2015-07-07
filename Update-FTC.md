@@ -1,0 +1,29 @@
+Wenn bei der Installation oder beim Update folgende Felermeldung kommt, erstelle eine Datei namens .skip und lege sie in das Verzeichnis system/modules/codeowl_fw_foundation/
+
+"Fatal error: Uncaught exception Exception with message Query error: Table 'your_databasename.tl_co_foundation_settings' doesn't exist (SELECT * FROM tl_co_foundation_settings) thrown in system/modules/core/library/Contao/Database/Statement.php on line 293"
+
+Danach: 
+### 1. bei eine Neuinstallation
+
+Aktualisiere die Datenbank über das Contao Backend.
+
+### 2. bei einem Update
+
+Es haben sich einige Tabellen-Namen in der MySQL-Datenbank geändert
+Benne diese Tabellen um:
+
+* "tl_ftc_presets" in "tl_co_presets"
+* "tl_ftc_settings" in "tl_co_foundation_settings"
+
+Lösche die .skip Datei wieder.
+Wenn du jetzt im Contao Backend eine Datenbankaktualisierung durchführst, sollten keine Änderungen angezeigt werden, außer diese hier:
+	
+`ALTER TABLE `tl_co_presets` ADD `offset` char(8) NOT NULL default '-';`
+`ALTER TABLE `tl_co_presets` CHANGE `preview` `preview` binary(16) NULL;`
+`ALTER TABLE `tl_co_presets` CHANGE `pull` `pull` char(8) NOT NULL default '-';	`
+`ALTER TABLE `tl_co_presets` CHANGE `push` `push` char(8) NOT NULL default '-';`
+`ALTER TABLE `tl_article` DROP `add_ftc_settings`;`
+
+Siehe auch Screenshot >>
+
+Damit bleiben dir alle wichtigen Datensätze und Einstellungen erhalten.
