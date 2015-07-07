@@ -1,6 +1,8 @@
+# Update FTC zu Codeowl Framework Foundation
+
 Wenn bei der Installation oder beim Update folgende Felermeldung kommt, erstelle eine Datei namens .skip und lege sie in das Verzeichnis system/modules/codeowl_fw_foundation/
 
-"Fatal error: Uncaught exception Exception with message Query error: Table 'your_databasename.tl_co_foundation_settings' doesn't exist (SELECT * FROM tl_co_foundation_settings) thrown in system/modules/core/library/Contao/Database/Statement.php on line 293"
+> "Fatal error: Uncaught exception Exception with message Query error: Table 'your_databasename.tl_co_foundation_settings' doesn't exist (SELECT * FROM tl_co_foundation_settings) thrown in system/modules/core/library/Contao/Database/Statement.php on line 293"
 
 Danach: 
 ### 1. bei eine Neuinstallation
