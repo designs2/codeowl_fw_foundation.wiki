@@ -1,15 +1,16 @@
 # Update FTC zu Codeowl Framework Foundation
 
-Wenn bei der Installation oder beim Update folgende Felermeldung kommt, erstelle eine Datei namens .skip und lege sie in das Verzeichnis system/modules/codeowl_fw_foundation/
+## Was tun bei dieser Fehlermeldung?
 
 > Fatal error: Uncaught exception Exception with message Query error: Table 'your_databasename.tl_co_foundation_settings' doesn't exist (SELECT * FROM tl_co_foundation_settings) thrown in system/modules/core/library/Contao/Database/Statement.php on line 293
 
-Danach: 
 ### 1. bei eine Neuinstallation
 
 Aktualisiere die Datenbank über das Contao Backend.
 
 ### 2. bei einem Update
+Wenn bei der Installation oder beim Update folgende Felermeldung kommt, erstelle eine Datei namens .skip und lege sie in das Verzeichnis system/modules/codeowl_fw_foundation/
+
 Lösche den Ordner "foundation" in "files/themes", damit die SCSS-Dateien auf die Version 5.2.2 upgedated werden.
 Es haben sich einige Tabellen-Namen in der MySQL-Datenbank geändert
 Benne diese Tabellen um:
