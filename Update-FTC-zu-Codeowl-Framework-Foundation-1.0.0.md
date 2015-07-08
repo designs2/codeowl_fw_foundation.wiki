@@ -29,6 +29,7 @@ Wenn du jetzt im Contao Backend eine Datenbankaktualisierung durchführst, sollt
 `ALTER TABLE `tl_co_presets` CHANGE `push` `push` char(8) NOT NULL default '-';`
 `ALTER TABLE `tl_article` DROP `add_ftc_settings`;`
 
+(add_ftc_settings kann gelöscht werden)
 Siehe auch Screenshot:
 
 ![Update Database](https://github.com/designs2/codeowl_fw_foundation/wiki/update-database-fw-foundation-1.0.0.png)
